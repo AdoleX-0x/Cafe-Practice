@@ -151,3 +151,42 @@ nav ul li a:active{
         width: 50%;
     }
 }
+@media (max-width: 494px) {
+    .nav-links {
+        gap: 20px;
+        font-size: 16px;
+        padding-left: 0px;
+    }
+    .restaurantname {
+        font-size: 10px;
+    }
+    .text .menudescription {
+        font-size: 30px;
+        line-height: 30px;
+    }
+    .text p {
+        font-size: 20px;
+        line-height: 20px;
+    }
+    .line {
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 14px;
+    }
+    .nav-links li {
+        font-size: 14px;
+    }
+    .container {
+        padding: 10px;
+    }
+    .foodsectiontitle {
+        padding: 0px 10px;
+    }
+    .lineseperator {
+        margin-top: 30px;
+        padding: 0px 10px;
+    }
+}
