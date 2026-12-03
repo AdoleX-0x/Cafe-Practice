@@ -50,6 +50,19 @@ nav ul li a:active{
     display: flex;
     justify-content: space-between;
 }
+.gridtest {
+    display: grid;
+    gap: 34px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin: 30px auto;
+}
+.foodlabel{
+    background-color: white;
+    padding: 10px;
+    width: 100%;
+    font-size: 20px;
+    border-radius: 15px;
+}
 .text{
     width: 55%;
 }
@@ -125,6 +138,7 @@ nav ul li a:active{
     text-align: center;
     color: rgb(109, 106, 104);
 }
+
 @media (max-width: 768px) {
     .container{
         padding: 20px;
